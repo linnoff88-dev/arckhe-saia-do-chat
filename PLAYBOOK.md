@@ -1,7 +1,7 @@
 # Playbook — Saia do chat: do chat ao seu primeiro agente agendado
 
 Da pasta vazia ao agente trabalhando sozinho, degrau por degrau (AL2 → AL5). Base: os 17 passos do
-[OSWork](https://eventos.inema.pro/oswork/#comece) (curso e kit grátis do INEMA.CLUB). Aqui eles estão
+[OSWork](https://linnoff88-dev.github.io/arckhe-saia-do-chat/oswork/#comece) (curso e kit grátis do ARCKHÉ AI). Aqui eles estão
 organizados pela escada, e acrescentamos o que o OSWork não cobre: as regras com prova (AL4) e a rotina
 agendada com alarme (AL5).
 
@@ -73,7 +73,7 @@ Se aparecer "winget não é reconhecido", instale o **Instalador de Aplicativo**
 git config --global user.name "Seu Nome"
 git config --global user.email "voce@email.com"
 cd %USERPROFILE%\projetos
-git clone https://github.com/inematds/saia-do-chat.git
+git clone https://github.com/linnoff88-dev/arckhe-saia-do-chat.git
 ```
 Agora existe `projetos\saia-do-chat`, com os modelos que os próximos passos copiam.
 
@@ -159,7 +159,7 @@ No Linux/VPS, o `rotina.sh` já corta em 30 minutos e grava o alarme. No Mac, o 
 
 No Mac, Linux ou numa VPS (passos 14 a 17 do OSWork levam o projeto para a VPS):
 ```bash
-cp ~/projetos/saia-do-chat/modelos/rotina.sh ~/projetos/meu-agente/rotina.sh
+cp ~/projetos/arckhe-saia-do-chat/modelos/rotina.sh ~/projetos/meu-agente/rotina.sh
 chmod +x ~/projetos/meu-agente/rotina.sh
 ( crontab -l 2>/dev/null; echo "0 8 * * * $HOME/projetos/meu-agente/rotina.sh" ) | crontab -
 ```
@@ -190,10 +190,10 @@ bash scripts/checar.sh
 Confere: os modelos existem, o `AGENTS.md` tem as 4 seções obrigatórias, o `rotina.sh` passa no `bash -n`
 e grava o alarme, o `rotina.bat` chama o agente com prova e grava o alarme.
 
-## Próximos degraus (outros kits grátis do INEMA)
+## Próximos degraus (outros kits grátis do ARCKHÉ AI)
 
-- OSWork completo (8 módulos, 49 aulas): https://inematds.github.io/oswork-v62/
-- Formação Do chat ao agente (terminal, assistente com memória, filas, redes): https://inematds.github.io/do-chat-ao-agente-v72/
-- Exercícios do chat ao criador de agentes: https://github.com/inematds/jornada-agentes
-- Medir o seu nível real nos registros do Claude/Codex: https://inematds.github.io/nivel-ia/guia/
-- Esperar trabalho longo sem ficar na tela: https://inematds.github.io/espera-sem-voce/guia/
+- OSWork completo (8 módulos, 49 aulas): https://linnoff88-dev.github.io/arckhe-saia-do-chat/oswork-v62/
+- Formação Do chat ao agente (terminal, assistente com memória, filas, redes): https://linnoff88-dev.github.io/arckhe-saia-do-chat/do-chat-ao-agente-v72/
+- Exercícios do chat ao criador de agentes: https://github.com/linnoff88-dev/jornada-agentes
+- Medir o seu nível real nos registros do Claude/Codex: https://linnoff88-dev.github.io/arckhe-saia-do-chat/guia/
+- Esperar trabalho longo sem ficar na tela: https://linnoff88-dev.github.io/arckhe-saia-do-chat/guia/

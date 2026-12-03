@@ -1,37 +1,38 @@
 <!DOCTYPE html>
-<!-- Guia (pt) do kit "Saia do chat" (inematds/saia-do-chat). Montado por scripts/montar-guia.py a partir de guia/_corpo-pt.html. -->
+<!-- Guia (pt) do kit "Saia do chat" (linnoff88-dev/saia-do-chat). Montado por scripts/montar-guia.py a partir de guia/_corpo-pt.html. -->
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Saia do chat — construa seus agentes, um degrau por vez</title>
-<meta name="description" content="Kit grátis do INEMA: saia do chat e construa seus agentes. A escada AL1–AL5, três saltos (pasta, regras com prova, rotina com alarme) e o caminho do OSWork.">
+<meta name="description" content="Kit grátis do ARCKHÉ AI: saia do chat e construa seus agentes. A escada AL1–AL5, três saltos (pasta, regras com prova, rotina com alarme) e o caminho do OSWork.">
 <meta property="og:title" content="Saia do chat — construa seus agentes, um degrau por vez">
-<meta property="og:description" content="Você ainda vive no chat. Quem saiu tem agentes. Kit grátis no inema.club, direto na internet.">
-<meta property="og:image" content="https://inematds.github.io/saia-do-chat/guia/assets/banner.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/saia-do-chat/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/saia-do-chat/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/saia-do-chat/guia/es/">
+<meta property="og:description" content="Você ainda vive no chat. Quem saiu tem agentes. Kit grátis no https://linnoff88-dev.github.io/arckhe-saia-do-chat, direto na internet.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-saia-do-chat/../capa/capa.png">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-saia-do-chat/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-saia-do-chat/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-saia-do-chat/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
-    --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206;      /* amarelo como preenchimento + letra sobre ele */
-    --amb-t:#FACC15;                      /* amarelo como letra: só no escuro */
-    --link:#FACC15; --foco:#FACC15;
-    --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a; --dash:#4b4b5a;
+    --txt:#e8e6e0; --mut:#9a97a8;
+    --fill:#6C67BD; --tinta:#0a0a14;      /* amarelo como preenchimento + letra sobre ele */
+    --amb-t:#6C67BD;                      /* amarelo como letra: só no escuro */
+    --link:#6C67BD; --foco:#6C67BD;
+    --dica:#1a1a2e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309;
+    --amb-t:#1a1a22; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   *{box-sizing:border-box}
@@ -41,7 +42,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
@@ -53,7 +54,7 @@
   .topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .lang{display:inline-flex;gap:2px}
   .lang a{color:var(--mut);padding:.35em .55em;border-radius:6px}
   .lang a.on{color:var(--txt);background:var(--bg2)}
@@ -62,11 +63,11 @@
   .hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;align-items:center;padding-top:40px;padding-bottom:56px}
   .hero h1{letter-spacing:-.03em}
   .nome{display:inline-block;font:800 .9375rem/1.2 Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px}
-  body.light .nome{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .25em}
+  body.light .nome{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .25em}
   .manchete{display:block;font-size:clamp(2.3rem,5.2vw,3.6rem);font-weight:800;line-height:1.04}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.09rem,1.5vw,1.22rem);line-height:1.55;margin-top:18px;max-width:33em}
   .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -159,7 +160,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -196,7 +197,7 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .vigia{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(1.1rem,2vw,1.35rem)/1.1 Sora,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{font-size:clamp(2.1rem,4.6vw,3.2rem)}
   .banner{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35)}
   .banner img,.largo img,.pub img{display:block;width:100%;height:auto}
@@ -278,12 +279,12 @@
   .lnk{stroke:var(--mut);stroke-width:2;opacity:.45;stroke-dasharray:3 5}
   .lb{font:600 11.5px Sora,sans-serif;fill:var(--mut)}
   .ping{font:700 12px Sora,sans-serif;fill:var(--amb)}
-  body.light .ping{fill:#854d0e}
-  .tok{fill:var(--amb)} body.light .tok{fill:#EAB308}
+  body.light .ping{fill:#6C67BD}
+  .tok{fill:var(--amb)} body.light .tok{fill:#6C67BD}
   .ring{fill:none;stroke:var(--amb);stroke-width:2;opacity:0}
   .falha{font:600 11.5px Sora,sans-serif;fill:var(--bad)}  /* v2.2: duas imagens à direita no topo (banner ao lado do título, hero ao lado do botão) */
-  :root{--amb:#FACC15;--bad:#F0918A;--nd:#1b1b24;--ndon:#2a2410}
-  body.light{--amb:#a16207;--bad:#A83426;--nd:#ffffff;--ndon:#FEF9C3}
+  :root{--amb:#6C67BD;--bad:#F0918A;--nd:#1b1b24;--ndon:#2a2410}
+  body.light{--amb:#6C67BD;--bad:#A83426;--nd:#ffffff;--ndon:#6C67BD}
   .hero .wrap{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"top f2" "bot f1";column-gap:44px;row-gap:26px;align-items:center}
   .h-top{grid-area:top}.h-bot{grid-area:bot}
   .hero .f1,.hero .f2{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35)}
@@ -359,9 +360,9 @@
 
 <div class="topo"><div class="wrap">
   <span class="marca">
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-saia-do-chat" target="_blank" rel="noopener">ARCKHÉ AI</a>
     <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://linnoff88-dev.github.io/arckhe-saia-do-chat" target="_blank" rel="noopener">PRO</a>
   </span>
   <nav class="menu" aria-label="Seções">
     <a href="#passos">A escada</a><a href="#jeitos">3 saltos</a><a href="#importantes">Questões</a><a href="#comecar">Na prática</a><a href="#video">Vídeos</a><a href="#prova">Medido</a>
@@ -381,7 +382,7 @@
     </h1>
     <p class="lead">No chat você pergunta, copia e cola: o trabalho continua todo seu. Quem levou a IA para o terminal já tem agentes trabalhando sozinhos numa pasta, e quem não fizer isso vai perder esse mercado. Este kit leva você do chat ao seu primeiro agente agendado, degrau por degrau, pelo caminho do OSWork.</p>
   </div>
-  <figure class="f2"><img src="assets/banner.jpg" alt="Saia do chat: construa seus agentes, um degrau por vez" width="1400" height="788"></figure>
+  <figure class="f2"><img src="../capa/capa.png" alt="Saia do chat: construa seus agentes, um degrau por vez" width="1400" height="788"></figure>
   <div class="h-bot">
     <div class="cta">
       <a class="btn" href="#comecar">Copiar o pedido e começar
@@ -408,7 +409,7 @@
     <li><b>os 3 saltos</b>: do chat à pasta, da pasta às regras com prova, das regras à rotina com alarme;</li>
     <li><b>o pedido pronto</b>: você cola no chat que já usa e ele te guia, um passo por vez.</li>
   </ul>
-  <p class="mut">O caminho é o do <a href="https://eventos.inema.pro/oswork/#comece" target="_blank" rel="noopener">OSWork</a>, curso e kit grátis do INEMA.CLUB. Aqui ele está organizado pela escada, com os dois degraus de cima a mais.</p>
+  <p class="mut">O caminho é o do <a href="https://linnoff88-dev.github.io/arckhe-saia-do-chat/oswork/#comece" target="_blank" rel="noopener">OSWork</a>, curso e kit grátis do ARCKHÉ AI. Aqui ele está organizado pela escada, com os dois degraus de cima a mais.</p>
 </div></div></section>
 
 <section id="quem"><div class="wrap">
@@ -431,7 +432,7 @@
 </div></section>
 
 <section id="passos"><div class="wrap">
-  <figure class="largo topo-sec"><img src="assets/banner-grade.jpg" alt="Saia do chat: a escada, os saltos, o pedido e o OSWork" loading="lazy" width="1400" height="788"></figure>
+  <figure class="largo topo-sec"><img src="assets/../capa/capa.png" alt="Saia do chat: a escada, os saltos, o pedido e o OSWork" loading="lazy" width="1400" height="788"></figure>
   <hr class="risco">
   <p class="kicker">A escada</p>
   <h2>Cinco degraus. O chat é só o segundo.</h2>
@@ -500,7 +501,7 @@
       <p>Você abre o terminal (a janela de comandos que já vem no Windows), cria uma pasta e chama o agente dentro dela. O agente é a IA que lê e escreve nos seus arquivos sozinha. Ele só enxerga aquela pasta.</p>
       <p class="analogia"><b>Como no dia a dia:</b> em vez de ditar a carta por telefone, você entrega a pasta ao assistente e ele escreve direto nela.</p>
       <ul class="chips"><li>6 comandos para andar</li><li>uma pasta por agente</li><li>você aprova cada passo</li></ul>
-      <p class="origem">Passos 1 a 7 do <a href="https://eventos.inema.pro/oswork/#comece" target="_blank" rel="noopener">OSWork</a>.</p>
+      <p class="origem">Passos 1 a 7 do <a href="https://linnoff88-dev.github.io/arckhe-saia-do-chat/oswork/#comece" target="_blank" rel="noopener">OSWork</a>.</p>
       </div>
     </article>
     <article class="jeito-l">
@@ -529,7 +530,7 @@
       <p>Você escreve as regras uma vez num arquivo da pasta (o AGENTS.md, que o agente lê sozinho a cada vez). Nele vai a tarefa, onde salvar, o que ele não pode fazer e como provar. Cada entrega vem com a prova num relatório, e cada versão fica guardada, para desfazer quando quiser.</p>
       <p class="analogia"><b>Como no dia a dia:</b> o funcionário novo recebe o manual e devolve o serviço com o recibo. Você confere o recibo, não refaz o serviço.</p>
       <ul class="chips"><li>modelo de regras pronto</li><li>prova obrigatória</li><li>desfazer com o Git</li></ul>
-      <p class="origem">O modelo está no <a href="https://github.com/inematds/saia-do-chat/blob/main/modelos/AGENTS.md" target="_blank" rel="noopener">kit</a>; o OSWork ensina o AGENTS.md no módulo 5.</p>
+      <p class="origem">O modelo está no <a href="https://github.com/linnoff88-dev/arckhe-saia-do-chat/blob/main/modelos/AGENTS.md" target="_blank" rel="noopener">kit</a>; o OSWork ensina o AGENTS.md no módulo 5.</p>
       </div>
     </article>
     <article class="jeito-l">
@@ -558,7 +559,7 @@
       <p>O agendador do computador (no Windows, o Agendador de Tarefas; num servidor, o cron) chama o agente no horário. Ele segue as regras, grava o relatório e, se falhar ou passar do tempo, deixa o alarme. Só sobe para cá a tarefa que passou 7 dias no AL4 sem correção grande.</p>
       <p class="analogia"><b>Como no dia a dia:</b> o despertador da padaria liga o forno às 5h. O padeiro só levanta se o alarme de fumaça tocar.</p>
       <ul class="chips"><li>rotina pronta (Windows e servidor)</li><li>tempo máximo</li><li>alarme testado antes</li></ul>
-      <p class="origem">Rotinas no <a href="https://github.com/inematds/saia-do-chat/tree/main/modelos" target="_blank" rel="noopener">kit</a>; para rodar com o computador desligado, o OSWork ensina a levar o projeto para um servidor (VPS).</p>
+      <p class="origem">Rotinas no <a href="https://github.com/linnoff88-dev/arckhe-saia-do-chat/tree/main/modelos" target="_blank" rel="noopener">kit</a>; para rodar com o computador desligado, o OSWork ensina a levar o projeto para um servidor (VPS).</p>
       </div>
     </article>
   </div>
@@ -681,8 +682,8 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span id="copiarTxt">Copiar o pedido</span></button>
     </div>
 <pre id="pedidoTxt">Quero sair do chat e construir o meu primeiro agente de IA, um degrau por vez.
-Use como roteiro o playbook público https://github.com/inematds/saia-do-chat/blob/main/PLAYBOOK.md
-e a escada https://github.com/inematds/saia-do-chat/blob/main/ESCADA.md (AL1 a AL5).
+Use como roteiro o playbook público https://github.com/linnoff88-dev/arckhe-saia-do-chat/blob/main/PLAYBOOK.md
+e a escada https://github.com/linnoff88-dev/arckhe-saia-do-chat/blob/main/ESCADA.md (AL1 a AL5).
 Se não conseguir abrir os links, me diga e eu colo o conteúdo aqui.
 
 1. Primeiro me pergunte: qual computador eu uso (Windows, Mac ou Linux), qual assinatura tenho
@@ -695,9 +696,9 @@ Se não conseguir abrir os links, me diga e eu colo o conteúdo aqui.
   </div>
   <span class="vh" id="aviso" role="status" aria-live="polite"></span>
   <div class="cartoes3">
-    <div class="bloco"><h3>Quer estudar com calma?</h3><p class="mut">O <a href="https://inematds.github.io/oswork-v62/" target="_blank" rel="noopener">OSWork completo</a> tem 8 módulos e 49 aulas curtas, grátis. A <a href="https://eventos.inema.pro/oswork/#comece" target="_blank" rel="noopener">página dos 17 passos</a> mostra cada comando e o que aparece na tela.</p></div>
-    <div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não há instalador: o kit são os modelos e o passo a passo, no repositório <a href="https://github.com/inematds/saia-do-chat" target="_blank" rel="noopener">github.com/inematds/saia-do-chat</a>.</p></div>
-    <div class="bloco"><h3>É técnico?</h3><p class="mut">Os comandos, um por um, estão no <a href="https://github.com/inematds/saia-do-chat/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">passo a passo (playbook)</a> e no <a href="https://github.com/inematds/saia-do-chat#readme" target="_blank" rel="noopener">README</a>.</p></div>
+    <div class="bloco"><h3>Quer estudar com calma?</h3><p class="mut">O <a href="https://linnoff88-dev.github.io/arckhe-saia-do-chat/oswork-v62/" target="_blank" rel="noopener">OSWork completo</a> tem 8 módulos e 49 aulas curtas, grátis. A <a href="https://linnoff88-dev.github.io/arckhe-saia-do-chat/oswork/#comece" target="_blank" rel="noopener">página dos 17 passos</a> mostra cada comando e o que aparece na tela.</p></div>
+    <div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não há instalador: o kit são os modelos e o passo a passo, no repositório <a href="https://github.com/linnoff88-dev/arckhe-saia-do-chat" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-saia-do-chat</a>.</p></div>
+    <div class="bloco"><h3>É técnico?</h3><p class="mut">Os comandos, um por um, estão no <a href="https://github.com/linnoff88-dev/arckhe-saia-do-chat/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">passo a passo (playbook)</a> e no <a href="https://github.com/linnoff88-dev/arckhe-saia-do-chat#readme" target="_blank" rel="noopener">README</a>.</p></div>
   </div>
 </div></div></section>
 
@@ -711,19 +712,19 @@ Se não conseguir abrir os links, me diga e eu colo o conteúdo aqui.
     <figure class="short"><a href="https://www.youtube.com/shorts/lan8U3ynXwM" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/lan8U3ynXwM/hqdefault.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true">▶</span></a><figcaption>Qual é o seu nível de IA? A escada AL1–AL5</figcaption></figure>
     <figure class="short"><a href="https://www.youtube.com/shorts/yFfYMhI24VU" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/yFfYMhI24VU/hqdefault.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true">▶</span></a><figcaption>O AL5 que chama você quando precisa</figcaption></figure>
   </div>
-  <p class="sub">E o OSWork na prática, comando por comando, do terminal vazio ao site no ar: <a href="https://inematds.github.io/oswork-terminal/videos/" target="_blank" rel="noopener">assistir (8 min)</a>.</p>
+  <p class="sub">E o OSWork na prática, comando por comando, do terminal vazio ao site no ar: <a href="https://linnoff88-dev.github.io/arckhe-saia-do-chat/oswork-terminal/videos/" target="_blank" rel="noopener">assistir (8 min)</a>.</p>
 </div></section>
 
 <section id="prova"><div class="wrap">
   <p class="kicker">Medido</p>
   <h2>Medido nos sistemas de quem fez o kit</h2>
   <div class="numeros">
-    <div class="numero"><b>56%</b><span>do trabalho com IA de Nei Maldaner, do INEMA, que fez este kit, já é conduzido pela IA (30 dias até 12/11/2026, kit nivel-ia)</span></div>
+    <div class="numero"><b>56%</b><span>do trabalho com IA de Nei Maldaner, do ARCKHÉ AI, que fez este kit, já é conduzido pela IA (30 dias até 12/11/2026, kit nivel-ia)</span></div>
     <div class="numero"><b>961</b><span>vídeos públicos em 30 dias nos sistemas do Nei (13/11/2026)</span></div>
     <div class="numero"><b>98,9%</b><span>sem erro, no mesmo período (13/11/2026)</span></div>
     <div class="numero"><b>23 de 23</b><span>testes do kit passando, inclusive o alarme (02/12/2026)</span></div>
   </div>
-  <p class="sub">Os números dos sistemas do Nei vêm da medição do <a href="https://inematds.github.io/nivel-ia/guia/" target="_blank" rel="noopener">kit nivel-ia</a> nos registros do Nei. Meça os seus com o mesmo kit.</p>
+  <p class="sub">Os números dos sistemas do Nei vêm da medição do <a href="https://linnoff88-dev.github.io/arckhe-saia-do-chat/guia/" target="_blank" rel="noopener">kit nivel-ia</a> nos registros do Nei. Meça os seus com o mesmo kit.</p>
 </div></section>
 
 <section id="perguntas"><div class="wrap"><div class="col">
@@ -743,14 +744,14 @@ Se não conseguir abrir os links, me diga e eu colo o conteúdo aqui.
   <h2>De onde vem</h2>
   <p class="sub">Este kit é um atalho. Os dois cursos grátis abaixo levam você mais longe, no seu ritmo.</p>
   <div class="cartoes3" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">
-    <div class="bloco"><h3>OSWork</h3><p class="mut">Do terminal vazio ao agente, GitHub e servidor, em 17 passos copiando e colando.</p><p class="mut"><a href="https://eventos.inema.pro/oswork/#comece" target="_blank" rel="noopener">Os 17 passos</a> · <a href="https://inematds.github.io/oswork-v62/" target="_blank" rel="noopener">Curso completo (8 módulos)</a></p></div>
-    <div class="bloco"><h3>Do chat ao agente</h3><p class="mut">A formação em 4 degraus: o terminal, um assistente seu com memória no Telegram, filas de tarefas para a noite e redes no automático.</p><p class="mut"><a href="https://inematds.github.io/do-chat-ao-agente-v72/" target="_blank" rel="noopener">Visão geral da formação</a> · <a href="https://inematds.github.io/do-chat-ao-agente-terminal-v72/" target="_blank" rel="noopener">Degrau 1: o terminal</a> · <a href="https://inematds.github.io/do-chat-ao-agente-jarvis-v72/" target="_blank" rel="noopener">Degrau 2: o seu assistente</a> · <a href="https://inematds.github.io/do-chat-ao-agente-filas-v72/" target="_blank" rel="noopener">Degrau 3: filas</a> · <a href="https://inematds.github.io/do-chat-ao-agente-redes-v72/" target="_blank" rel="noopener">Degrau 4: redes</a></p></div>
+    <div class="bloco"><h3>OSWork</h3><p class="mut">Do terminal vazio ao agente, GitHub e servidor, em 17 passos copiando e colando.</p><p class="mut"><a href="https://linnoff88-dev.github.io/arckhe-saia-do-chat/oswork/#comece" target="_blank" rel="noopener">Os 17 passos</a> · <a href="https://linnoff88-dev.github.io/arckhe-saia-do-chat/oswork-v62/" target="_blank" rel="noopener">Curso completo (8 módulos)</a></p></div>
+    <div class="bloco"><h3>Do chat ao agente</h3><p class="mut">A formação em 4 degraus: o terminal, um assistente seu com memória no Telegram, filas de tarefas para a noite e redes no automático.</p><p class="mut"><a href="https://linnoff88-dev.github.io/arckhe-saia-do-chat/do-chat-ao-agente-v72/" target="_blank" rel="noopener">Visão geral da formação</a> · <a href="https://linnoff88-dev.github.io/arckhe-saia-do-chat/do-chat-ao-agente-terminal-v72/" target="_blank" rel="noopener">Degrau 1: o terminal</a> · <a href="https://linnoff88-dev.github.io/arckhe-saia-do-chat/do-chat-ao-agente-jarvis-v72/" target="_blank" rel="noopener">Degrau 2: o seu assistente</a> · <a href="https://linnoff88-dev.github.io/arckhe-saia-do-chat/do-chat-ao-agente-filas-v72/" target="_blank" rel="noopener">Degrau 3: filas</a> · <a href="https://linnoff88-dev.github.io/arckhe-saia-do-chat/do-chat-ao-agente-redes-v72/" target="_blank" rel="noopener">Degrau 4: redes</a></p></div>
   </div>
 </div></section>
 
 <section class="fecho"><div class="wrap">
   <h2>E você: qual tarefa vai tirar do chat primeiro?</h2>
-  <p>O caminho inteiro está no OSWork e neste kit, grátis no <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>, direto na internet.</p>
+  <p>O caminho inteiro está no OSWork e neste kit, grátis no <a href="https://linnoff88-dev.github.io/arckhe-saia-do-chat" target="_blank" rel="noopener">https://linnoff88-dev.github.io/arckhe-saia-do-chat</a>, direto na internet.</p>
   <div class="cta"><a class="btn" href="#comecar">Ir para o pedido</a></div>
 </div></section>
 
@@ -758,9 +759,9 @@ Se não conseguir abrir os links, me diga e eu colo o conteúdo aqui.
 
 <footer><div class="wrap">
   <nav aria-label="Rodapé">
-    <span>Saia do chat — construa seus agentes · kit do INEMA</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/saia-do-chat" target="_blank" rel="noopener">GitHub</a>
+    <span>Saia do chat — construa seus agentes · kit do ARCKHÉ AI</span>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-saia-do-chat" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-saia-do-chat" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Tema claro</button>
 </div></footer>

@@ -8,22 +8,22 @@ ref = pathlib.Path.home() / 'projetos/espera-sem-voce/guia' / ('' if lang == 'pt
 t = ref.read_text()  # scripts já traduzidos no idioma
 META = {
  'pt': ('pt-BR', 'Saia do chat — construa seus agentes, um degrau por vez',
-        'Kit grátis do INEMA: saia do chat e construa seus agentes. A escada AL1–AL5, três saltos (pasta, regras com prova, rotina com alarme) e o caminho do OSWork.',
-        'Você ainda vive no chat. Quem saiu tem agentes. Kit grátis no inema.club, direto na internet.'),
+        'Kit grátis do ARCKHÉ AI: saia do chat e construa seus agentes. A escada AL1–AL5, três saltos (pasta, regras com prova, rotina com alarme) e o caminho do OSWork.',
+        'Você ainda vive no chat. Quem saiu tem agentes. Kit grátis no https://linnoff88-dev.github.io/arckhe-saia-do-chat, direto na internet.'),
  'en': ('en', 'Leave the chat — build your own agents, one step at a time',
-        'Free INEMA kit: leave the chat and build your own agents. The AL1–AL5 ladder, three jumps (folder, rules with proof, routine with alarm) and the OSWork path.',
-        'You still live in the chat. Those who left have agents. Free kit at inema.club, right on the internet.'),
+        'Free ARCKHÉ AI kit: leave the chat and build your own agents. The AL1–AL5 ladder, three jumps (folder, rules with proof, routine with alarm) and the OSWork path.',
+        'You still live in the chat. Those who left have agents. Free kit at https://linnoff88-dev.github.io/arckhe-saia-do-chat, right on the internet.'),
  'es': ('es', 'Sal del chat — construye tus agentes, un escalón a la vez',
-        'Kit gratis de INEMA: sal del chat y construye tus agentes. La escalera AL1–AL5, tres saltos (carpeta, reglas con prueba, rutina con alarma) y el camino de OSWork.',
-        'Todavía vives en el chat. Quien salió tiene agentes. Kit gratis en inema.club, directo en internet.'),
+        'Kit gratis de ARCKHÉ AI: sal del chat y construye tus agentes. La escalera AL1–AL5, tres saltos (carpeta, reglas con prueba, rutina con alarma) y el camino de OSWork.',
+        'Todavía vives en el chat. Quien salió tiene agentes. Kit gratis en https://linnoff88-dev.github.io/arckhe-saia-do-chat, directo en internet.'),
 }
 hl, title, desc, ogd = META[lang]
-base = 'https://inematds.github.io/saia-do-chat/guia/'
+base = 'https://linnoff88-dev.github.io/arckhe-saia-do-chat/guia/'
 img = base + 'assets/banner' + ('' if lang == 'pt' else '-' + lang) + '.jpg'
 style = t[t.find('<style>'):t.find('</style>') + 8]
 scripts = t[t.rfind('</footer>') + 9:t.rfind('</body>')].replace('espera-sem-voce-theme', 'saia-do-chat-theme')
 head = f'''<!DOCTYPE html>
-<!-- Guia ({lang}) do kit "Saia do chat" (inematds/saia-do-chat). Montado por scripts/montar-guia.py a partir de guia/_corpo-{lang}.html. -->
+<!-- Guia ({lang}) do kit "Saia do chat" (linnoff88-dev/saia-do-chat). Montado por scripts/montar-guia.py a partir de guia/_corpo-{lang}.html. -->
 <html lang="{hl}">
 <head>
 <meta charset="utf-8">

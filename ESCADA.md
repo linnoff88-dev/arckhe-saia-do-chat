@@ -20,5 +20,5 @@ O nível é de uma TAREFA, não da pessoa. A mesma pessoa tem tarefas em degraus
 - Tarefa crítica (cliente, dinheiro, publicação) para no **AL4**: a IA prepara e você confere.
 - AL4 → AL5 só depois de 7 dias de rotina sem correção grande, e com alarme testado.
 
-Mesma escada dos kits [nivel-ia](https://inematds.github.io/nivel-ia/guia/) e
-[Escada 2028](https://inematds.github.io/futuro2028/guia/).
+Mesma escada dos kits [nivel-ia](https://linnoff88-dev.github.io/arckhe-saia-do-chat/guia/) e
+[Escada 2028](https://linnoff88-dev.github.io/arckhe-saia-do-chat/guia/).

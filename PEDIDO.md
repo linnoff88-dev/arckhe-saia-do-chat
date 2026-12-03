@@ -5,8 +5,8 @@ Depois do degrau AL3, cole o mesmo pedido dentro do agente (Claude Code ou Codex
 
 ```text
 Quero sair do chat e construir o meu primeiro agente de IA, um degrau por vez.
-Use como roteiro o playbook público https://github.com/inematds/saia-do-chat/blob/main/PLAYBOOK.md
-e a escada https://github.com/inematds/saia-do-chat/blob/main/ESCADA.md (AL1 a AL5).
+Use como roteiro o playbook público https://github.com/linnoff88-dev/arckhe-saia-do-chat/blob/main/PLAYBOOK.md
+e a escada https://github.com/linnoff88-dev/arckhe-saia-do-chat/blob/main/ESCADA.md (AL1 a AL5).
 Se não conseguir abrir os links, me diga e eu colo o conteúdo aqui.
 
 1. Primeiro me pergunte: qual computador eu uso (Windows, Mac ou Linux), qual assinatura tenho

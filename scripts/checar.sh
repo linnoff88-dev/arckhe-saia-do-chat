@@ -19,7 +19,7 @@ t "rotina.bat chama o Codex com call (sem call o .bat acabaria antes do alarme)"
 t "rotina.bat grava ALARME.txt" "grep -q 'ALARME.txt' modelos/rotina.bat"
 t "rotina.bat confere o AGENTS.md antes de chamar o agente" "grep -q 'if not exist AGENTS.md goto alarme' modelos/rotina.bat"
 t "rotina.bat sem acento (cmd)" "! grep -qP '[^\\x00-\\x7F]' modelos/rotina.bat"
-clone=$(grep -n 'git clone https://github.com/inematds/saia-do-chat' PLAYBOOK.md | head -1 | cut -d: -f1)
+clone=$(grep -n 'git clone https://github.com/linnoff88-dev/arckhe-saia-do-chat' PLAYBOOK.md | head -1 | cut -d: -f1)
 copia=$(grep -nF 'saia-do-chat\modelos' PLAYBOOK.md | head -1 | cut -d: -f1)
 t "PLAYBOOK baixa o kit (linha ${clone:-?}) antes de copiar dele (linha ${copia:-?})" "[ -n '$clone' ] && [ -n '$copia' ] && [ $clone -lt ${copia:-0} ]"
 t "ESCADA.md tem os 5 degraus" "[ \$(grep -cE '^\| AL[1-5] ' ESCADA.md) -eq 5 ]"

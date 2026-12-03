@@ -1,16 +1,16 @@
 # Leave the chat — build your agents
 
-[![Leave the chat](guia/assets/banner-en.jpg)](https://inematds.github.io/saia-do-chat/guia/en/)
+[![Leave the chat](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-saia-do-chat/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## What it is
 
-A free INEMA kit for people who only use AI in the chat and want agents working for them. It shows you the AL1–AL5 ladder (which rung each of your tasks is on) and takes you, in three jumps, from the chat to an agent that works in a folder of yours, then with rules and proof, and finally to a scheduled routine that only calls you if something goes wrong. The path is the one from OSWork, INEMA.CLUB's free course and kit. You need a computer and a Claude or ChatGPT subscription.
+A free ARCKHÉ AI kit for people who only use AI in the chat and want agents working for them. It shows you the AL1–AL5 ladder (which rung each of your tasks is on) and takes you, in three jumps, from the chat to an agent that works in a folder of yours, then with rules and proof, and finally to a scheduled routine that only calls you if something goes wrong. The path is the one from OSWork, ARCKHÉ AI's free course and kit. You need a computer and a Claude or ChatGPT subscription.
 
 ## 📖 Guide
 
-Full guide (landing + step by step, no commands): **https://inematds.github.io/saia-do-chat/guia/en/**
+Full guide (landing + step by step, no commands): **https://linnoff88-dev.github.io/arckhe-saia-do-chat/guia/en/**
 
 🎬 Videos: the 5 "Leave the chat" Shorts are added to the guide as soon as they are published.
 
@@ -18,8 +18,8 @@ Full guide (landing + step by step, no commands): **https://inematds.github.io/s
 
 ```text
 I want to leave the chat and build my first AI agent, one rung at a time.
-Use as your script the public playbook https://github.com/inematds/saia-do-chat/blob/main/PLAYBOOK.md
-and the ladder https://github.com/inematds/saia-do-chat/blob/main/ESCADA.md (AL1 to AL5).
+Use as your script the public playbook https://github.com/linnoff88-dev/arckhe-saia-do-chat/blob/main/PLAYBOOK.md
+and the ladder https://github.com/linnoff88-dev/arckhe-saia-do-chat/blob/main/ESCADA.md (AL1 to AL5).
 If you can't open the links, tell me and I'll paste the content here.
 
 1. First ask me: which computer I use (Windows, Mac or Linux), which subscription I have
@@ -35,7 +35,7 @@ If you can't open the links, tell me and I'll paste the content here.
 
 | View | Where |
 |---|---|
-| **Roadmap** (what to understand) | the [guide](https://inematds.github.io/saia-do-chat/guia/en/) and the [ladder](ESCADA.md) (in Portuguese) |
+| **Roadmap** (what to understand) | the [guide](https://linnoff88-dev.github.io/arckhe-saia-do-chat/guia/en/) and the [ladder](ESCADA.md) (in Portuguese) |
 | **Playbook** (from zero to a scheduled agent) | [PLAYBOOK.md](PLAYBOOK.md) (in Portuguese) — commands, what appears on the screen and "done when" for each rung |
 | **Kit** (ready to use) | [modelos/](modelos) — agent rules, Windows and Mac/Linux/VPS routine + [test](scripts/checar.sh) |
 
@@ -68,21 +68,21 @@ bash scripts/checar.sh
 
 Who does it: 🧠 session with Nei · ⚙️ script/timer · 🤖 `claude -p`
 
-1. 🧠 Nei's request (02/12/2026): 5 Shorts "Leave the chat and build your agents" (lives1, 3, 4, 6, 7) + a step-by-step project from the chat to the terminal, with OSWork as reference, published on INEMA.FTD and on the portal.
+1. 🧠 Nei's request (02/12/2026): 5 Shorts "Leave the chat and build your agents" (lives1, 3, 4, 6, 7) + a step-by-step project from the chat to the terminal, with OSWork as reference, published on ARCKHÉ AI.FTD and on the portal.
 2. 🧠 Kit: `ESCADA.md`, `PLAYBOOK.md`, `modelos/`, `scripts/checar.sh` → `bash scripts/checar.sh` (23 ok).
-3. 🧠 Guide images: `bash scripts/gera-imagens-guia.sh` (Codex `image_gen`); banners via the `projetos-landing-guia` skill (`gerar-banner.sh`, 6 = 2 styles × 3 languages); cover via `capa-inema`.
-4. 🧠 Guide: write `guia/_corpo-pt.html` → translate with `inema-traduz` into `_corpo-en/es` → `python3 scripts/montar-guia.py pt|en|es`.
+3. 🧠 Guide images: `bash scripts/gera-imagens-guia.sh` (Codex `image_gen`); banners via the `projetos-landing-guia` skill (`gerar-banner.sh`, 6 = 2 styles × 3 languages); cover via `capa-arckhe`.
+4. 🧠 Guide: write `guia/_corpo-pt.html` → translate with `arckhe-traduz` into `_corpo-en/es` → `python3 scripts/montar-guia.py pt|en|es`.
 5. 🤖 Independent reviewer of the guide (runbook `revisor-independente.md`), score in `revisor-nota.py`.
 6. 🧠 `git push` → GitHub Pages via Actions (`.github/workflows/pages.yml`).
-7. 🧠 Portal (skill `atualiza-portal`) and topic on INEMA.FTD (skill `postar-telegram`).
+7. 🧠 Portal (skill `atualiza-portal`) and topic on ARCKHÉ AI.FTD (skill `postar-telegram`).
 8. 🧠 Shorts: scripts and hook in `~/projetos/output/explica-saia/` (`gerar_roteiros.py`, hook critic), images (`gera_imagens.sh`), avatars in the HeyGen studio (`avatares.sh`), tickets (`gerar_bilhetes.py`).
 9. 🤖 `continua` watcher ("saia" queue): for each Short, downloads the avatar, renders, QA, yt-pub-x3 queue for the channel and the video on v3.
 10. ⚙️ `continua` watcher item `saia-shorts-guia`: `python3 scripts/embutir-shorts.py` embeds each published Short into the guide (3 languages), commit + push; finishes when all 5 are there.
 
 ## Based on
 
-- [OSWork](https://eventos.inema.pro/oswork/#comece): the 17 steps from the terminal to the agent, GitHub and VPS (full course: [OSWork v6.2](https://inematds.github.io/oswork-v62/)).
-- [From chat to agent](https://inematds.github.io/do-chat-ao-agente-v72/) (in Portuguese): the 4-step program — [terminal](https://inematds.github.io/do-chat-ao-agente-terminal-v72/), [assistant with memory](https://inematds.github.io/do-chat-ao-agente-jarvis-v72/), [queues](https://inematds.github.io/do-chat-ao-agente-filas-v72/) and [social media on autopilot](https://inematds.github.io/do-chat-ao-agente-redes-v72/).
-- The AL1–AL5 ladder from the [nivel-ia](https://inematds.github.io/nivel-ia/guia/) and [Escada 2028](https://inematds.github.io/futuro2028/guia/) kits.
+- [OSWork](https://linnoff88-dev.github.io/arckhe-saia-do-chat/oswork/#comece): the 17 steps from the terminal to the agent, GitHub and VPS (full course: [OSWork v6.2](https://linnoff88-dev.github.io/arckhe-saia-do-chat/oswork-v62/)).
+- [From chat to agent](https://linnoff88-dev.github.io/arckhe-saia-do-chat/do-chat-ao-agente-v72/) (in Portuguese): the 4-step program — [terminal](https://linnoff88-dev.github.io/arckhe-saia-do-chat/do-chat-ao-agente-terminal-v72/), [assistant with memory](https://linnoff88-dev.github.io/arckhe-saia-do-chat/do-chat-ao-agente-jarvis-v72/), [queues](https://linnoff88-dev.github.io/arckhe-saia-do-chat/do-chat-ao-agente-filas-v72/) and [social media on autopilot](https://linnoff88-dev.github.io/arckhe-saia-do-chat/do-chat-ao-agente-redes-v72/).
+- The AL1–AL5 ladder from the [nivel-ia](https://linnoff88-dev.github.io/arckhe-saia-do-chat/guia/) and [Escada 2028](https://linnoff88-dev.github.io/arckhe-saia-do-chat/guia/) kits.
 
-Open and free content from [INEMA.CLUB](https://inema.club).
+Open and free content from [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-saia-do-chat).
