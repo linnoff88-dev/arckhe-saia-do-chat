@@ -1,7 +1,7 @@
 # Playbook — Saia do chat: do chat ao seu primeiro agente agendado
 
 Da pasta vazia ao agente trabalhando sozinho, degrau por degrau (AL2 → AL5). Base: os 17 passos do
-[OSWork](https://linnoff88-dev.github.io/arckhe-saia-do-chat/oswork/#comece) (curso e kit grátis do ARCKHÉ AI). Aqui eles estão
+[OSWork](https://linnoff88-dev.github.io/arckhe-saia-do-chat/) (curso e kit grátis do ARCKHÉ AI). Aqui eles estão
 organizados pela escada, e acrescentamos o que o OSWork não cobre: as regras com prova (AL4) e a rotina
 agendada com alarme (AL5).
 

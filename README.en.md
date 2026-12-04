@@ -1,6 +1,6 @@
 # Leave the chat — build your agents
 
-[![Leave the chat](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-saia-do-chat/guia/en/)
+[![Leave the chat](https://linnoff88-dev.github.io/arckhe-saia-do-chat/guia/)](https://linnoff88-dev.github.io/arckhe-saia-do-chat/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -81,8 +81,8 @@ Who does it: 🧠 session with Nei · ⚙️ script/timer · 🤖 `claude -p`
 
 ## Based on
 
-- [OSWork](https://linnoff88-dev.github.io/arckhe-saia-do-chat/oswork/#comece): the 17 steps from the terminal to the agent, GitHub and VPS (full course: [OSWork v6.2](https://linnoff88-dev.github.io/arckhe-saia-do-chat/oswork-v62/)).
-- [From chat to agent](https://linnoff88-dev.github.io/arckhe-saia-do-chat/do-chat-ao-agente-v72/) (in Portuguese): the 4-step program — [terminal](https://linnoff88-dev.github.io/arckhe-saia-do-chat/do-chat-ao-agente-terminal-v72/), [assistant with memory](https://linnoff88-dev.github.io/arckhe-saia-do-chat/do-chat-ao-agente-jarvis-v72/), [queues](https://linnoff88-dev.github.io/arckhe-saia-do-chat/do-chat-ao-agente-filas-v72/) and [social media on autopilot](https://linnoff88-dev.github.io/arckhe-saia-do-chat/do-chat-ao-agente-redes-v72/).
+- [OSWork](https://linnoff88-dev.github.io/arckhe-saia-do-chat/): the 17 steps from the terminal to the agent, GitHub and VPS (full course: [OSWork v6.2](https://linnoff88-dev.github.io/arckhe-saia-do-chat/)).
+- [From chat to agent](https://linnoff88-dev.github.io/arckhe-saia-do-chat/) (in Portuguese): the 4-step program — [terminal](https://linnoff88-dev.github.io/arckhe-saia-do-chat/), [assistant with memory](https://linnoff88-dev.github.io/arckhe-saia-do-chat/), [queues](https://linnoff88-dev.github.io/arckhe-saia-do-chat/) and [social media on autopilot](https://linnoff88-dev.github.io/arckhe-saia-do-chat/).
 - The AL1–AL5 ladder from the [nivel-ia](https://linnoff88-dev.github.io/arckhe-saia-do-chat/guia/) and [Escada 2028](https://linnoff88-dev.github.io/arckhe-saia-do-chat/guia/) kits.
 
 Open and free content from [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-saia-do-chat).

@@ -1,6 +1,6 @@
 # Sal del chat — construye tus agentes
 
-[![Sal del chat](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-saia-do-chat/guia/es/)
+[![Sal del chat](https://linnoff88-dev.github.io/arckhe-saia-do-chat/guia/)](https://linnoff88-dev.github.io/arckhe-saia-do-chat/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -81,8 +81,8 @@ Quién lo hace: 🧠 sesión con Nei · ⚙️ script/timer · 🤖 `claude -p`
 
 ## Basado en
 
-- [OSWork](https://linnoff88-dev.github.io/arckhe-saia-do-chat/oswork/#comece): los 17 pasos del terminal al agente, GitHub y VPS (curso completo: [OSWork v6.2](https://linnoff88-dev.github.io/arckhe-saia-do-chat/oswork-v62/)).
-- [Del chat al agente](https://linnoff88-dev.github.io/arckhe-saia-do-chat/do-chat-ao-agente-v72/) (en portugués): la formación en 4 escalones — [terminal](https://linnoff88-dev.github.io/arckhe-saia-do-chat/do-chat-ao-agente-terminal-v72/), [asistente con memoria](https://linnoff88-dev.github.io/arckhe-saia-do-chat/do-chat-ao-agente-jarvis-v72/), [colas](https://linnoff88-dev.github.io/arckhe-saia-do-chat/do-chat-ao-agente-filas-v72/) y [redes en automático](https://linnoff88-dev.github.io/arckhe-saia-do-chat/do-chat-ao-agente-redes-v72/).
+- [OSWork](https://linnoff88-dev.github.io/arckhe-saia-do-chat/): los 17 pasos del terminal al agente, GitHub y VPS (curso completo: [OSWork v6.2](https://linnoff88-dev.github.io/arckhe-saia-do-chat/)).
+- [Del chat al agente](https://linnoff88-dev.github.io/arckhe-saia-do-chat/) (en portugués): la formación en 4 escalones — [terminal](https://linnoff88-dev.github.io/arckhe-saia-do-chat/), [asistente con memoria](https://linnoff88-dev.github.io/arckhe-saia-do-chat/), [colas](https://linnoff88-dev.github.io/arckhe-saia-do-chat/) y [redes en automático](https://linnoff88-dev.github.io/arckhe-saia-do-chat/).
 - La escalera AL1–AL5 de los kits [nivel-ia](https://linnoff88-dev.github.io/arckhe-saia-do-chat/guia/) y [Escada 2028](https://linnoff88-dev.github.io/arckhe-saia-do-chat/guia/).
 
 Contenido abierto y gratuito de [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-saia-do-chat).
