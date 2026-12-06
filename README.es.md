@@ -85,4 +85,4 @@ Quién lo hace: 🧠 sesión con Nei · ⚙️ script/timer · 🤖 `claude -p`
 - [Del chat al agente](https://linnoff88-dev.github.io/arckhe-saia-do-chat/) (en portugués): la formación en 4 escalones — [terminal](https://linnoff88-dev.github.io/arckhe-saia-do-chat/), [asistente con memoria](https://linnoff88-dev.github.io/arckhe-saia-do-chat/), [colas](https://linnoff88-dev.github.io/arckhe-saia-do-chat/) y [redes en automático](https://linnoff88-dev.github.io/arckhe-saia-do-chat/).
 - La escalera AL1–AL5 de los kits [nivel-ia](https://linnoff88-dev.github.io/arckhe-saia-do-chat/guia/) y [Escada 2028](https://linnoff88-dev.github.io/arckhe-saia-do-chat/guia/).
 
-Contenido abierto y gratuito de [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-saia-do-chat).
+Contenido abierto y gratuito de [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-saia-do-chat/).

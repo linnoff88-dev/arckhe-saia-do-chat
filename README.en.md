@@ -85,4 +85,4 @@ Who does it: 🧠 session with Nei · ⚙️ script/timer · 🤖 `claude -p`
 - [From chat to agent](https://linnoff88-dev.github.io/arckhe-saia-do-chat/) (in Portuguese): the 4-step program — [terminal](https://linnoff88-dev.github.io/arckhe-saia-do-chat/), [assistant with memory](https://linnoff88-dev.github.io/arckhe-saia-do-chat/), [queues](https://linnoff88-dev.github.io/arckhe-saia-do-chat/) and [social media on autopilot](https://linnoff88-dev.github.io/arckhe-saia-do-chat/).
 - The AL1–AL5 ladder from the [nivel-ia](https://linnoff88-dev.github.io/arckhe-saia-do-chat/guia/) and [Escada 2028](https://linnoff88-dev.github.io/arckhe-saia-do-chat/guia/) kits.
 
-Open and free content from [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-saia-do-chat).
+Open and free content from [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-saia-do-chat/).
