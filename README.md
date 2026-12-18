@@ -86,8 +86,8 @@ Quem faz: 🧠 sessão com o Nei · ⚙️ script/timer · 🤖 `claude -p`
 
 ## Baseado em
 
-- [OSWork](https://linnoff88-dev.github.io/arckhe-saia-do-chat/): os 17 passos do terminal ao agente, GitHub e VPS (curso completo: [OSWork v6.2](https://linnoff88-dev.github.io/arckhe-saia-do-chat/)).
-- [Do chat ao agente](https://linnoff88-dev.github.io/arckhe-saia-do-chat/): a formação em 4 degraus — [terminal](https://linnoff88-dev.github.io/arckhe-saia-do-chat/), [assistente com memória](https://linnoff88-dev.github.io/arckhe-saia-do-chat/), [filas](https://linnoff88-dev.github.io/arckhe-saia-do-chat/) e [redes no automático](https://linnoff88-dev.github.io/arckhe-saia-do-chat/).
+- [OSWork](https://linnoff88-dev.github.io/arckhe-saia-do-chat/guia/): os 17 passos do terminal ao agente, GitHub e VPS (curso completo: [OSWork v6.2](https://linnoff88-dev.github.io/arckhe-saia-do-chat/guia/)).
+- [Do chat ao agente](https://linnoff88-dev.github.io/arckhe-saia-do-chat/guia/): a formação em 4 degraus — [terminal](https://linnoff88-dev.github.io/arckhe-saia-do-chat/guia/), [assistente com memória](https://linnoff88-dev.github.io/arckhe-saia-do-chat/guia/), [filas](https://linnoff88-dev.github.io/arckhe-saia-do-chat/guia/) e [redes no automático](https://linnoff88-dev.github.io/arckhe-saia-do-chat/guia/).
 - A escada AL1–AL5 dos kits [nivel-ia](https://linnoff88-dev.github.io/arckhe-saia-do-chat/guia/) e [Escada 2028](https://linnoff88-dev.github.io/arckhe-saia-do-chat/guia/).
 
-Conteúdo aberto e gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-saia-do-chat/).
+Conteúdo aberto e gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-saia-do-chat/guia/).
